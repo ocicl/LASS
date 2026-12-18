@@ -4,6 +4,6 @@ Lisp Augmented Style Sheets
 
 |---------+------------------------------------------|
 | source  | git:https://codeberg.org/shinmera/LASS.git |
-| commit  | f3d8831                                  |
+| commit  | e0f293a                                  |
 | systems | lass                                     |
 |---------+------------------------------------------| 
